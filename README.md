@@ -1,0 +1,2 @@
+# Junkaro
+testing ai capabilities
